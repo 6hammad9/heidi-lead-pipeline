@@ -1,5 +1,7 @@
 # Heidi Lead Pipeline: Berlin Hausverwaltungen
 
+**English** · [Deutsch](README.de.md)
+
 An automated pipeline that finds Berlin property management companies (Hausverwaltungen),
 has an AI agent research each company's website, checks every claim the agent makes against
 the page it came from, and scores each company as a lead for a metering service provider.
